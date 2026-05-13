@@ -66,7 +66,8 @@ Hospital-RL-Resource-Allocation/
 ├── RL_Project.pdf            # Full Project Report
 ├── README.md
 └── images/                   # Screenshots of results (optional)
-'''bash
+
+```bash
 
 
 **🚀 How to Run**
